@@ -1,0 +1,21 @@
+{
+  "name": "rfp-requirements-checklist",
+  "displayName": "RFP Requirements Checklist",
+  "version": "0.1.0",
+  "description": "Turn one tender PDF into a bid checklist of mandatory requirements, deadlines, and required attachments. Every finding has a page and a source quote.",
+  "author": {
+    "name": "Fogolan"
+  },
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "keywords": [
+    "RFP",
+    "request for proposal",
+    "tender",
+    "bid checklist",
+    "submission requirements",
+    "procurement",
+    "proposal deadlines",
+    "PDF review"
+  ]
+}
