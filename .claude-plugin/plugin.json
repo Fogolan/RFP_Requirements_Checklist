@@ -8,6 +8,10 @@
   },
   "license": "MIT",
   "icon": "./.claude-plugin/icon.png",
+  "repository": "https://github.com/Fogolan/RFP_Requirements_Checklist",
+  "documentationUrl": "https://github.com/Fogolan/RFP_Requirements_Checklist/blob/main/README.md",
+  "supportUrl": "https://github.com/Fogolan/RFP_Requirements_Checklist/issues",
+  "privacyPolicyUrl": "https://github.com/Fogolan/RFP_Requirements_Checklist/blob/main/PRIVACY.md",
   "keywords": [
     "RFP",
     "request for proposal",
